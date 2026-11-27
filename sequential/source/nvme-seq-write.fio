@@ -1,5 +1,5 @@
 [global]
-name=write_arquivo_unico
+name=seq_write
 readwrite=write
 bs=128k
 direct=1
@@ -12,8 +12,7 @@ runtime=60
 group_reporting=1
 
 [nvme0]
-#filename=/mnt/disk0/dados.bin
-filename=/dev/nvme0n1
+filename=/mnt/disk0/seq-write.bin
 
-#[nvme1]
-#filename=/mnt/disk1/dados.bin
+[nvme1]
+filename=/mnt/disk1/seq-write.bin

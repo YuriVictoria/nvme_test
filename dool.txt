@@ -1,0 +1,1 @@
+dool -m -cC all -dD total,nvme0n1,nvme1n1 --aio --disk-util --disk-avgqu --disk-tps --disk-avgrq --disk-wait --output teste-local-nvme.csv 1

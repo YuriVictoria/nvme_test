@@ -1,0 +1,4 @@
+for dev in nvme0 nvme1; do
+  bdf=$(basename $(readlink -f /sys/class/nvme/$dev/device))
+  sudo setpci -s "$bdf" CAP_EXP+0x08.w=0x0000:0x7000
+done
