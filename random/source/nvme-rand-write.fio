@@ -1,0 +1,1 @@
+sudo fio   --name=randwrite_128k   --filename=/mnt/disk0/fio_4k_preparado.bin   --rw=randwrite   --bs=128k   --direct=1   --ioengine=libaio   --iodepth=32   --numjobs=1   --size=8G   --time_based   --runtime=30   --ramp_time=5   --overwrite=1   --allow_file_create=0   --fallocate=none   --group_reporting

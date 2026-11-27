@@ -1,0 +1,17 @@
+[global]
+name=preparacao_rand
+rw=write
+bs=4K
+direct=1
+ioengine=libaio
+iodepth=128
+size=8G
+fallocate=none
+group_reporting=1
+
+[nvme0]
+filename=/mnt/disk0/4k_preparado.bin
+
+[nvme1]
+filename=/mnt/disk1/4k_preparado.bin
+
