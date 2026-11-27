@@ -6,8 +6,9 @@ direct=1
 ioengine=libaio
 iodepth=32
 numjobs=1
-#size=10G
+size=10G
 time_based=1
+ramp_time=10
 runtime=60
 group_reporting=1
 
@@ -15,4 +16,5 @@ group_reporting=1
 filename=/mnt/disk0/seq-write.bin
 
 [nvme1]
+new_group
 filename=/mnt/disk1/seq-write.bin

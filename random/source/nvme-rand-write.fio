@@ -1,1 +1,22 @@
-sudo fio   --name=randwrite_128k   --filename=/mnt/disk0/fio_4k_preparado.bin   --rw=randwrite   --bs=128k   --direct=1   --ioengine=libaio   --iodepth=32   --numjobs=1   --size=8G   --time_based   --runtime=30   --ramp_time=5   --overwrite=1   --allow_file_create=0   --fallocate=none   --group_reporting
+[global]
+name=randwrite_4k
+rw=randwrite
+bs=4k
+direct=1
+ioengine=libaio
+iodepth=128
+numjobs=1
+size=8G
+time_based=1
+ramp_time=5
+runtime=30
+overwrite=1
+fallocate=none
+group_reporting=1
+
+[nvme0]
+filename=/mnt/disk0/4k_preparado.bin
+
+[nvme1]
+new_group
+filename=/mnt/disk1/4k_preparado.bin

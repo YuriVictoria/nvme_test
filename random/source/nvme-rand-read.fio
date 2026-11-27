@@ -1,6 +1,6 @@
 [global]
 name=nvme-rand-read
-time_based
+time_based=1
 ramp_time=5
 runtime=30
 readwrite=randread
@@ -11,10 +11,12 @@ direct=1
 numjobs=16
 iodepth=16
 group_reporting=1
+allow_file_create=0
+
 [nvme0]
-new_group
-filename=/dev/nvme0n1
+filename=/mnt/disk0/4k_preparado.bin
+
 [nvme1]
 new_group
-filename=/dev/nvme1n1
+filename=/mnt/disk1/4k_preparado.bin
 

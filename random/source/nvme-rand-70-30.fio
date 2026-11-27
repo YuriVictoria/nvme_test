@@ -1,11 +1,18 @@
 [global]
-name=preparacao_rand
-rw=write
-bs=4K
-direct=1
+rw=randrw
+rwmixread=70
+bs=4k
 ioengine=libaio
+direct=1
+numjobs=1
 iodepth=128
 size=8G
+time_based=1
+ramp_time=5
+runtime=30
+randrepeat=1
+allow_file_create=1
+overwrite=1
 fallocate=none
 group_reporting=1
 
@@ -13,5 +20,5 @@ group_reporting=1
 filename=/mnt/disk0/4k_preparado.bin
 
 [nvme1]
+new_group
 filename=/mnt/disk1/4k_preparado.bin
-
