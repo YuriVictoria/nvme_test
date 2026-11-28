@@ -1,1 +1,9 @@
-dool -m -cC all -dD total,nvme0n1,nvme1n1 --aio --disk-util --disk-avgqu --disk-tps --disk-avgrq --disk-wait --output teste-local-nvme.csv 1
+# Exemplo para o nvme-seq-write.fio
+perfil=sequential/source/nvme-seq-write.fio
+pasta="$HOME/nvme_test/sequential/output/$(hostname -s)/write"
+base="$pasta/128"
+mkdir -p "$pasta"
+
+dool -T --bytes -m -cC all -dD total,nvme0n1,nvme1n1 \
+  --aio --disk-util --disk-avgqu --disk-tps --disk-avgrq --disk-wait \
+  --output "${base}.csv" 1

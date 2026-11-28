@@ -1,0 +1,7 @@
+# Exemplo para o nvme-seq-write.fio
+perfil=sequential/source/nvme-seq-write.fio
+pasta="$HOME/nvme_test/sequential/output/$(hostname -s)/write"
+base="$pasta/128"
+mkdir -p "$pasta"
+
+time sudo fio --output-format=json --output="${base}.json" "$perfil"
